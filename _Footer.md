@@ -1,1 +1,1 @@
-[Download](https://github.com/Speedysnail6/Speedysite/releases) | [Repo](https://github.com/Speedysnail6/Speedysite) | [Docs](https://github.com/)
+[Download](https://github.com/Speedysnail6/Speedysite/releases) | [Source](https://github.com/Speedysnail6/Speedysite) | [Docs](https://github.com/) | [Demo](http://speedysnail6.com/speedysite)
