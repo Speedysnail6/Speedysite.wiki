@@ -1,1 +1,1 @@
-[GitHub](https://github.com/)
+[Download](https://github.com/Speedysnail6/Speedysite/releases) | [Repo](https://github.com/Speedysnail6/Speedysite) | [Docs](https://github.com/)
