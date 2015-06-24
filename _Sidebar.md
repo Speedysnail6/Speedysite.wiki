@@ -1,2 +1,0 @@
-1. [Installation](https://github.com/Speedysnail6/Speedysite/wiki/Installation)
-2. [Hooking up a page with Speedysite](https://github.com/Speedysnail6/Speedysite/wiki/Hooking-up-a-page-with-Speedysite)
