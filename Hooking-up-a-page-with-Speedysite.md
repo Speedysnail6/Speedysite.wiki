@@ -23,9 +23,7 @@ After you have Speedysite installled, you can begin hooking up a page so it can 
 
 4. Here comes the fun part! For each section you'd like to make editable, cut the existing content and put `<?php ss('section_name'); ?>`. Replace `section_name` of what you would like to call that specific area of the page. [?](http://pastebin.com/eQYFPdx6)
     - If you would like to keep the content in the section, you can do these three things:
-        1. You can put `<?php ss('section_name', 'default content'); ?>` and replace default content with the HTML that was in that section before you made it editable. The issue is that the code cannot have single quotes unless you escape the quotes using [this](http://speedysnail6.com/quote-escape/). ?
-
-        _After somebody (including you) visits the page, the default value will not update until you delete the html file for the section in the `inf` folder._
+        1. You can put `<?php ss('section_name', 'default content'); ?>` and replace default content with the HTML that was in that section before you made it editable. The issue is that the code cannot have single quotes unless you escape the quotes using [this](http://speedysnail6.com/quote-escape/). Also, if somebody including yourself visits the page, you have to delete the html file in the `inf` folder for the default content to update.?
 
         2. You can directly edit the html file in the `inf` folder and change it to the section contents. The file name is your section name with `.html` after it. If you edit that, the section on the page will update accordingly.
         3. Change it with the Speedysite editor. Log into Speedysite and click the edit button then go to source and paste the appropriate HTML in and save it!
