@@ -1,0 +1,2 @@
+- [Installation](Installation)
+- [Hooking up a page with Speedysite](Hooking-up-a-page-with-Speedysite)
