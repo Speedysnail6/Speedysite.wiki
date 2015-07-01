@@ -10,4 +10,4 @@ For this, you need to have your site on a server that is running PHP. Almost all
 
 4. Now in the server files, you will find that the `inf` folder is created with `config.php` in it. You can edit that file to change your username and password for Speedysite. The default username is `admin` and password is `password`. Change the values in the quotes to change the username and password. More configuration options are listed [here](#).
 
-_Next step: [Hooking up a page with Speedysite](#)_
+_Next step: [Hooking up a page with Speedysite](Hooking-up-a-page-with-Speedysite)_
